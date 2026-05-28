@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cards de Exercícios Rápidos (1 a 12) - JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard">
+        
+        <div class="sidebar">
+            <h2>EXERCÍCIOS RÁPIDOS</h2>
+            <div class="sidebar-scroll">
+                <button class="nav-btn active" onclick="switchExercise(1)">1. Par ou Ímpar</button>
+                <button class="nav-btn" onclick="switchExercise(2)">2. Tabuada (For)</button>
+                <button class="nav-btn" onclick="switchExercise(3)">3. Classificar Idade</button>
+                <button class="nav-btn" onclick="switchExercise(4)">4. Sistema de Notas</button>
+                <button class="nav-btn" onclick="switchExercise(5)">5. Qual é o Maior?</button>
+                <button class="nav-btn" onclick="switchExercise(6)">6. Pares de 1 a 50</button>
+                <button class="nav-btn" onclick="switchExercise(7)">7. Média de 5 Números</button>
+                <button class="nav-btn" onclick="switchExercise(8)">8. Contador de Vogais</button>
+                <button class="nav-btn" onclick="switchExercise(9)">9. Primos de 1 a 100</button>
+                <button class="nav-btn" onclick="switchExercise(10)">10. Inverter Palavra</button>
+                <button class="nav-btn" onclick="switchExercise(11)">11. Real para Dólar</button>
+                <button class="nav-btn" onclick="switchExercise(12)">12. Fibonacci</button>
+            </div>
+        </div>
+
+       
+        <div class="content-area">
+            
+            
+            <div id="ex-1" class="exercise-card active">
+                <h3>Card 1: Verificar Par ou Ímpar</h3>
+                <p class="desc">Peça um número ao usuário e informe se ele é par ou ímpar.</p>
+                <input type="number" id="inputEx1" placeholder="Digite um número inteiro">
+                <button onclick="rodarEx1()">Verificar</button>
+                <div class="result" id="resEx1"></div>
+            </div>
+
+            <div id="ex-2" class="exercise-card">
+                <h3>Card 2: Gerador de Tabuada</h3>
+                <p class="desc">Receba um número e mostre sua tabuada de 1 até 10 usando "for".</p>
+                <input type="number" id="inputEx2" placeholder="Digite o número da tabuada">
+                <button onclick="rodarEx2()">Gerar Tabuada</button>
+                <div class="result" id="resEx2"></div>
+            </div>
+
+            <div id="ex-3" class="exercise-card">
+                <h3>Card 3: Classificador de Idade</h3>
+                <p class="desc">Peça a idade de uma pessoa e informe sua classificação de faixa etária.</p>
+                <input type="number" id="inputEx3" min="0" placeholder="Digite a idade">
+                <button onclick="rodarEx3()">Classificar</button>
+                <div class="result" id="resEx3"></div>
+            </div>
+
+            <div id="ex-4" class="exercise-card">
+                <h3>Card 4: Sistema de Notas Escolar</h3>
+                <p class="desc">Receba uma nota e informe: aprovado, recuperação ou reprovado.</p>
+                <input type="number" id="inputEx4" min="0" max="10" step="0.1" placeholder="Digite a nota (0 a 10)">
+                <button onclick="rodarEx4()">Verificar Situação</button>
+                <div class="result" id="resEx4"></div>
+            </div>
+
+            <div id="ex-5" class="exercise-card">
+                <h3>Card 5: Comparador de Números</h3>
+                <p class="desc">Peça dois números e mostre qual deles é o maior.</p>
+                <div class="row-inputs">
+                    <input type="number" id="inputEx5A" placeholder="Número A">
+                    <input type="number" id="inputEx5B" placeholder="Número B">
+                </div>
+                <button onclick="rodarEx5()">Comparar</button>
+                <div class="result" id="resEx5"></div>
+            </div>
+
+            <div id="ex-6" class="exercise-card">
+                <h3>Card 6: Números Pares entre 1 e 50</h3>
+                <p class="desc">Mostre todos os números pares entre 1 e 50.</p>
+                <button onclick="rodarEx6()">Listar Números Pares</button>
+                <div class="result" id="resEx6"></div>
+            </div>
+
+            <div id="ex-7" class="exercise-card">
+                <h3>Card 7: Média de 5 Números</h3>
+                <p class="desc">Peça 5 números ao usuário e mostre a média deles. Considere casas decimais.</p>
+                <div class="grid-inputs">
+                    <input type="number" step="any" class="inputEx7" placeholder="N1">
+                    <input type="number" step="any" class="inputEx7" placeholder="N2">
+                    <input type="number" step="any" class="inputEx7" placeholder="N3">
+                    <input type="number" step="any" class="inputEx7" placeholder="N4">
+                    <input type="number" step="any" class="inputEx7" placeholder="N5">
+                </div>
+                <button onclick="rodarEx7()">Calcular Média</button>
+                <div class="result" id="resEx7"></div>
+            </div>
+
+            <div id="ex-8" class="exercise-card">
+                <h3>Card 8: Contador de Vogais</h3>
+                <p class="desc">Faça um sistema que conte quantas vogais existem em uma palavra.</p>
+                <input type="text" id="inputEx8" placeholder="Digite uma palavra (Ex: paralelepípedo)">
+                <button onclick="rodarEx8()">Contar Vogais</button>
+                <div class="result" id="resEx8"></div>
+            </div>
+
+            <div id="ex-9" class="exercise-card">
+                <h3>Card 9: Números Primos entre 1 e 100</h3>
+                <p class="desc">Mostre todos os números primos entre 1 e 100.</p>
+                <button onclick="rodarEx9()">Listar Números Primos</button>
+                <div class="result" id="resEx9"></div>
+            </div>
+
+           
+            <div id="ex-10" class="exercise-card">
+                <h3>Card 10: Inverter Palavra</h3>
+                <p class="desc">Inverta uma palavra digitada pelo usuário.</p>
+                <input type="text" id="inputEx10" placeholder="Digite um texto ou palavra">
+                <button onclick="rodarEx10()">Inverter</button>
+                <div class="result" id="resEx10"></div>
+            </div>
+
+            
+            <div id="ex-11" class="exercise-card">
+                <h3>Card 11: Conversor Real para Dólar</h3>
+                <p class="desc">Crie uma função que receba um valor em reais e converta para dólar usando uma cotação fixa.</p>
+                <div class="row-inputs">
+                    <input type="number" step="0.01" id="inputEx11Val" placeholder="Valor em R$">
+                    <input type="number" step="0.01" id="inputEx11Cot" placeholder="Cotação (Ex: 5.25)">
+                </div>
+                <button onclick="rodarEx11()">Converter</button>
+                <div class="result" id="resEx11"></div>
+            </div>
+
+        
+            <div id="ex-12" class="exercise-card">
+                <h3>Card 12: Sequência de Fibonacci</h3>
+                <p class="desc">Faça uma função que receba um número e retorne a sequência de Fibonacci até ele.</p>
+                <input type="number" id="inputEx12" min="1" placeholder="Ex: Digite 50 para ver a sequência até 50">
+                <button onclick="rodarEx12()">Gerar Sequência</button>
+                <div class="result" id="resEx12"></div>
+            </div>
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
